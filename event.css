@@ -1,0 +1,262 @@
+
+:root {
+    --bs-primary: #6546D7;
+    --bs-primary-rgb: 101, 70, 215;
+    --bs-secondary: #FF8A45;
+    --bs-secondary-rgb: 255, 138, 69;
+    --bs-light: #F6F4FC;
+    --bs-dark: #211D35;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #211D35;
+}
+
+.navbar-brand {
+    color: #6546D7;
+}
+
+.nav-link {
+    font-weight: 400;
+    margin: 0 7px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #6546D7;
+}
+
+.btn-primary {
+    background-color: #6546D7;
+    border-color: #6546D7;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #4d32b5;
+    border-color: #4d32b5;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(101, 70, 215, 0.25);
+}
+
+.btn-secondary {
+    background-color: #FF8A45;
+    border-color: #FF8A45;
+    color: white;
+    transition: 0.4s;
+}
+
+.btn-secondary:hover {
+    background-color: #e87532;
+    border-color: #e87532;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+    color: #6546D7;
+    border-color: #6546D7;
+    transition: 0.3s;
+}
+
+.btn-outline-primary:hover {
+    background-color: #6546D7;
+    border-color: #6546D7;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(101, 70, 215, 0.2);
+}
+
+.hero {
+    background-color: #F6F4FC;
+}
+
+.hero h1 span {
+    color: #6546D7;
+}
+
+.hero-img {
+    height: 420px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.section-label {
+    color: #6546D7;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.category-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(101, 70, 215, 0.15);
+}
+
+.category-card i {
+    font-size: 35px;
+    color: #6546D7;
+}
+
+.category-card h6 {
+    font-size: 14px;
+}
+
+.event-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.event-card img {
+    height: 210px;
+    object-fit: cover;
+}
+
+.event-card .card-body {
+    padding: 22px;
+}
+
+.date-box {
+    background-color: #F6F4FC;
+    color: #6546D7;
+    font-weight: bold;
+    text-align: center;
+    padding: 7px 13px;
+    border-radius: 8px;
+    font-size: 19px;
+    line-height: 1.2;
+}
+
+.date-box small {
+    font-size: 11px;
+}
+
+.featured-event {
+    background-color: #F6F4FC;
+}
+
+.featured-event img {
+    height: 370px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.feature-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(101, 70, 215, 0.12);
+}
+
+.feature-card i {
+    font-size: 40px;
+    color: #6546D7;
+}
+
+.feature-card p {
+    font-size: 14px;
+}
+
+.organizer-section {
+    background: linear-gradient(120deg, #6546D7, #211D35);
+}
+
+.newsletter {
+    background-color: #F6F4FC;
+}
+
+.newsletter .form-control {
+    border: 1px solid #ddd;
+}
+
+.newsletter .form-control:focus {
+    border-color: #6546D7;
+    box-shadow: 0 0 0 0.2rem rgba(101, 70, 215, 0.15);
+}
+
+.footer {
+    background-color: #211D35;
+    color: white;
+}
+
+.footer p {
+    color: #c5c1d2;
+    font-size: 14px;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #c5c1d2;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #FF8A45;
+    padding-left: 5px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #FF8A45;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-img {
+        height: 280px;
+    }
+
+    .featured-event img {
+        height: 260px;
+    }
+
+    .organizer-section h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero .btn {
+        font-size: 14px;
+    }
+
+    .event-card img {
+        height: 190px;
+    }
+}
